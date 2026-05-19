@@ -1,0 +1,566 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - generic:
+      - link "Skip to main content" [ref=e2] [cursor=pointer]
+      - link "Accessibility help" [ref=e3] [cursor=pointer]:
+        - /url: https://support.google.com/websearch/answer/181196?hl=en-IN
+      - link "Accessibility feedback" [ref=e4] [cursor=pointer]
+  - generic [ref=e9]:
+    - search [ref=e10]:
+      - generic [ref=e12]:
+        - link "Go to Google Home" [ref=e14] [cursor=pointer]:
+          - /url: https://www.google.com/webhp?hl=en&sa=X&ved=0ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8QPAgK
+          - img [ref=e15]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - combobox "Search" [ref=e26]: banoffee pie recipe banoffee pie recipe
+            - generic [ref=e27]:
+              - button "Clear" [ref=e29] [cursor=pointer]:
+                - img [ref=e31]
+              - generic [ref=e34]:
+                - button "Search by voice" [ref=e35] [cursor=pointer]:
+                  - img [ref=e36]
+                - button "Search by image" [ref=e38] [cursor=pointer]:
+                  - img [ref=e39]
+          - button "Search" [ref=e41] [cursor=pointer]:
+            - img [ref=e44]
+    - generic [ref=e46]:
+      - button "Settings" [ref=e48] [cursor=pointer]:
+        - img [ref=e51]
+      - generic [ref=e54]:
+        - button "Google apps" [ref=e56] [cursor=pointer]:
+          - img [ref=e57]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/search%3Fq%3Dbanoffee%2Bpie%2Brecipe%26sca_esv%3D5d2af034129297de%26source%3Dhp%26ei%3DmjUMar_AGqWLseMPx7W7uQs%26iflsig%3DAFdpzrgAAAAAagxDqjz7oV6Na-risTx_yJcxzf_6KGl7%26ved%3D0ahUKEwi_9a7njMWUAxWlRWwGHcfaLrcQ4dUDCBs%26uact%3D5%26oq%3Dbanoffee%2Bpie%2Brecipe%26gs_lp%3DEgdnd3Mtd2l6IhNiYW5vZmZlZSBwaWUgcmVjaXBlMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABDIFEAAYgAQyBRAAGIAEMgUQABiABEi-SFAAWABwAHgAkAEAmAGFAaABhQGqAQMwLjG4AQPIAQD4AQGYAgGgApEBmAMAkgcDMC4xoAeQBbIHAzAuMbgHkQHCBwMzLTHIBwqACAE%26sclient%3Dgws-wiz%26sei%3DsTUMaonfE-LvseMPl8ziyAE&ec=futura_srp_og_si_72236_p
+  - generic [ref=e63]:
+    - navigation [ref=e69]:
+      - generic [ref=e75]:
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - link "AI Mode" [ref=e80] [cursor=pointer]:
+              - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&udm=50&source=hp&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&aep=1&ntc=1&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q2J8OegQICxAD
+              - generic [ref=e83]: AI Mode
+          - listitem [ref=e84]:
+            - link "All" [disabled] [ref=e85]:
+              - generic [ref=e87]: All
+          - listitem [ref=e88]:
+            - link "Short videos" [ref=e89] [cursor=pointer]:
+              - /url: /search?sca_esv=5d2af034129297de&udm=39&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&q=banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Qs6gLegQIERAB
+              - generic [ref=e91]: Short videos
+          - listitem [ref=e92]:
+            - link "Videos" [ref=e93] [cursor=pointer]:
+              - /url: /search?sca_esv=5d2af034129297de&udm=7&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&q=banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8QtKgLegQIEhAB
+              - generic [ref=e95]: Videos
+          - listitem [ref=e96]:
+            - link "Images" [ref=e97] [cursor=pointer]:
+              - /url: /search?sca_esv=5d2af034129297de&udm=2&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&q=banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8QtKgLegQIEBAB
+              - generic [ref=e99]: Images
+          - listitem [ref=e100]:
+            - link "Forums" [ref=e101] [cursor=pointer]:
+              - /url: /search?sca_esv=5d2af034129297de&udm=18&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&q=banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Qs6gLegQIDhAB
+              - generic [ref=e103]: Forums
+          - listitem [ref=e104]:
+            - link "Shopping" [ref=e105] [cursor=pointer]:
+              - /url: /search?sca_esv=5d2af034129297de&udm=28&fbs=ADc_l-aN0CWEZBOHjofHoaMMDiKpV6Bbbmx4QVaoKkiRQ2jlwvCHF0Eqz8cUq4JjDCZnrJEJPua1MxnlJWIzg-ca3uHtIoKdi0gAHS3m0W86wI_pK79ixcKZItb891ui7Ss-XAzDGy8Knqm-GBZ7Hr7O0geJ5qo8JRBFVi7ZXEKkfY9PQNrvWipHnjONTk5iWEjrkVthZbeqXVBnuxYNUEr_BoH20HL-zQ&q=banoffee+pie+recipe&ved=1t:220175&ictx=111
+              - generic [ref=e107]: Shopping
+          - listitem [ref=e108]:
+            - button "More filters" [ref=e109] [cursor=pointer]:
+              - generic "More filters" [ref=e110]:
+                - generic [ref=e111]:
+                  - generic [ref=e112]: More
+                  - img [ref=e114]
+        - button "Tools" [ref=e117] [cursor=pointer]:
+          - generic [ref=e119]:
+            - generic [ref=e120]: Tools
+            - img [ref=e122]
+    - heading "Search Results" [level=1] [ref=e124]
+    - main [ref=e130]:
+      - generic [ref=e134]:
+        - generic [ref=e137]:
+          - heading "Web results" [level=2] [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e142]:
+              - link "Banoffee Pie Recipe Sally's Baking Addiction https://sallysbakingaddiction.com › banoffee-pie" [ref=e144] [cursor=pointer]:
+                - /url: https://sallysbakingaddiction.com/banoffee-pie/
+                - heading "Banoffee Pie Recipe" [level=3] [ref=e145]
+                - generic [ref=e150]:
+                  - generic [ref=e152]: Sally's Baking Addiction
+                  - generic [ref=e154]: https://sallysbakingaddiction.com › banoffee-pie
+              - button "About this result" [ref=e155] [cursor=pointer]:
+                - img [ref=e158]
+            - generic [ref=e161]:
+              - generic [ref=e162]: 19 Jan 2022 —
+              - generic [ref=e163]:
+                - text: This shockingly easy banoffee pie recipe combines a crunchy graham cracker
+                - emphasis [ref=e164]: crust
+                - text: ", soft and sweet dulce de leche, thick slices of fresh banana, and a mountain ..."
+              - link "Read more" [ref=e165] [cursor=pointer]:
+                - /url: https://sallysbakingaddiction.com/banoffee-pie/#:~:text=This%20shockingly%20easy%20banoffee%20pie,mountain%20of%20billowy%20whipped%20cream.
+            - link "banoffee pie recipe from sallysbakingaddiction.com" [ref=e168] [cursor=pointer]:
+              - /url: https://sallysbakingaddiction.com/banoffee-pie/
+              - img "banoffee pie recipe from sallysbakingaddiction.com" [ref=e170]
+            - generic [ref=e172]:
+              - img "Rated 4.8 out of 5, (38) user reviews" [ref=e173]:
+                - text: "4.8"
+                - img [ref=e174]
+                - text: (38)
+              - text: · 3 hrs 35 mins
+        - generic [ref=e180]:
+          - generic [ref=e183]:
+            - link "Banoffee Pie Recipe Pinch of Yum https://pinchofyum.com › banoffee-pie" [ref=e185] [cursor=pointer]:
+              - /url: https://pinchofyum.com/banoffee-pie
+              - heading "Banoffee Pie Recipe" [level=3] [ref=e186]
+              - generic [ref=e191]:
+                - generic [ref=e193]: Pinch of Yum
+                - generic [ref=e195]: https://pinchofyum.com › banoffee-pie
+            - button "About this result" [ref=e196] [cursor=pointer]:
+              - img [ref=e199]
+          - generic [ref=e202]:
+            - generic [ref=e203]: 8 Apr 2026 —
+            - generic [ref=e204]:
+              - text: This
+              - emphasis [ref=e205]: banoffee pie recipe
+              - text: features a graham cracker crust, silky toffee filling, sliced bananas, and whipped cream.
+          - link "banoffee pie recipe from pinchofyum.com" [ref=e208] [cursor=pointer]:
+            - /url: https://pinchofyum.com/banoffee-pie
+            - img "banoffee pie recipe from pinchofyum.com" [ref=e210]
+          - generic [ref=e212]:
+            - img "Rated 4.9 out of 5, (51) user reviews" [ref=e213]:
+              - text: "4.9"
+              - img [ref=e214]
+              - text: (51)
+            - text: · 2 hrs 25 mins
+        - generic [ref=e220]:
+          - generic [ref=e223]:
+            - 'link "Banoffee Pie {Foolproof Recipe!} Taming Twins https://www.tamingtwins.com › ... › Desserts" [ref=e225] [cursor=pointer]':
+              - /url: https://www.tamingtwins.com/banoffee-pie-recipe/
+              - 'heading "Banoffee Pie {Foolproof Recipe!}" [level=3] [ref=e226]'
+              - generic [ref=e231]:
+                - generic [ref=e233]: Taming Twins
+                - generic [ref=e235]: https://www.tamingtwins.com › ... › Desserts
+            - button "About this result" [ref=e236] [cursor=pointer]:
+              - img [ref=e239]
+          - generic [ref=e242]:
+            - generic [ref=e243]: 16 Mar 2026 —
+            - generic [ref=e244]:
+              - text: This is
+              - emphasis [ref=e245]: Banoffee Pie
+              - text: is a tried & tested, foolproof recipe that is delicious every time. Buttery biscuit & rich homemade caramel, oh hello!
+          - link "banoffee pie recipe from www.tamingtwins.com" [ref=e248] [cursor=pointer]:
+            - /url: https://www.tamingtwins.com/banoffee-pie-recipe/
+            - img "banoffee pie recipe from www.tamingtwins.com" [ref=e250]
+          - generic [ref=e252]:
+            - img "Rated 5.0 out of 5, (44) user reviews" [ref=e253]:
+              - text: "5.0"
+              - img [ref=e254]
+              - text: (44)
+            - text: · 1 hr 30 mins
+        - generic [ref=e260]:
+          - generic [ref=e262]:
+            - heading "Videos" [level=2] [ref=e263]
+            - button "About this result" [ref=e264] [cursor=pointer]:
+              - img [ref=e267]
+          - generic [ref=e270]:
+            - generic [ref=e276]:
+              - generic [ref=e277]:
+                - generic [ref=e278]:
+                  - link "Easy Banoffee Pie Recipe YouTube Preppy Kitchen 27 Aug 2025" [ref=e280] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=W6BPdCIiK_0
+                    - heading "Easy Banoffee Pie Recipe YouTube Preppy Kitchen 27 Aug 2025" [level=3] [ref=e281]:
+                      - generic [ref=e284]: Easy Banoffee Pie Recipe
+                      - generic [ref=e286]:
+                        - generic [ref=e287]:
+                          - text: YouTube
+                          - generic [ref=e288]: · Preppy Kitchen
+                        - generic [ref=e289]: 27 Aug 2025
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: YouTube
+                            - generic: · Preppy Kitchen
+                      - button "About this result" [ref=e290] [cursor=pointer]:
+                        - img [ref=e293]
+                - button "Easy Banoffee Pie Recipe by Preppy Kitchen on YouTube. Play on Google. 11:12" [ref=e295] [cursor=pointer]:
+                  - generic [ref=e296]:
+                    - img [ref=e302]
+                    - generic [ref=e305]:
+                      - generic [ref=e306]: 11:12
+                      - img [ref=e309]
+              - button "Make a delicious and easy Banoffee Pie with a graham cracker crust, dulce de leche, bananas, whipped cream, and toffee bits." [ref=e312] [cursor=pointer]:
+                - generic [ref=e316]: Make a delicious and easy Banoffee Pie with a graham cracker crust, dulce de leche, bananas, whipped cream, and toffee bits.
+            - generic [ref=e322]:
+              - generic [ref=e323]:
+                - link "Banoffee Pie Recipe YouTube The Cooking Foodie 1 Feb 2024" [ref=e325] [cursor=pointer]:
+                  - /url: https://www.youtube.com/watch?v=EcGh4Fx9pyY
+                  - heading "Banoffee Pie Recipe YouTube The Cooking Foodie 1 Feb 2024" [level=3] [ref=e326]:
+                    - generic [ref=e329]: Banoffee Pie Recipe
+                    - generic [ref=e331]:
+                      - generic [ref=e332]:
+                        - text: YouTube
+                        - generic [ref=e333]: · The Cooking Foodie
+                      - generic [ref=e334]: 1 Feb 2024
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - text: YouTube
+                          - generic: · The Cooking Foodie
+                    - button "About this result" [ref=e335] [cursor=pointer]:
+                      - img [ref=e338]
+              - button "Banoffee Pie Recipe by The Cooking Foodie on YouTube. Play on Google. 2:54" [ref=e340] [cursor=pointer]:
+                - generic [ref=e341]:
+                  - img [ref=e344]
+                  - generic [ref=e347]:
+                    - generic [ref=e348]: 2:54
+                    - img [ref=e351]
+            - generic [ref=e358]:
+              - generic [ref=e359]:
+                - generic [ref=e360]:
+                  - link "Easy No-Bake Banoffee Pie | Mary Berry Dessert Recipe YouTube Mary Berry 6 days ago" [ref=e362] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=QVPDNJQTRl8
+                    - heading "Easy No-Bake Banoffee Pie | Mary Berry Dessert Recipe YouTube Mary Berry 6 days ago" [level=3] [ref=e363]:
+                      - generic [ref=e366]: Easy No-Bake Banoffee Pie | Mary Berry Dessert Recipe
+                      - generic [ref=e368]:
+                        - generic [ref=e369]:
+                          - text: YouTube
+                          - generic [ref=e370]: · Mary Berry
+                        - generic [ref=e371]: 6 days ago
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: YouTube
+                            - generic: · Mary Berry
+                      - button "About this result" [ref=e372] [cursor=pointer]:
+                        - img [ref=e375]
+                - button "Easy No-Bake Banoffee Pie | Mary Berry Dessert Recipe by Mary Berry on YouTube. Play on Google. 3:15" [ref=e377] [cursor=pointer]:
+                  - generic [ref=e378]:
+                    - img [ref=e384]
+                    - generic [ref=e387]:
+                      - generic [ref=e388]: 3:15
+                      - img [ref=e391]
+              - button "Create a no-bake banoffee pie with a digestive biscuit crust, a rich caramel made from butter, muscovado sugar, and condensed milk." [ref=e394] [cursor=pointer]:
+                - generic [ref=e398]: Create a no-bake banoffee pie with a digestive biscuit crust, a rich caramel made from butter, muscovado sugar, and condensed milk.
+            - generic [ref=e404]:
+              - generic [ref=e405]:
+                - generic [ref=e406]:
+                  - link "Banoffee Pie YouTube Preppy Kitchen 15 Jul 2020" [ref=e408] [cursor=pointer]:
+                    - /url: https://www.youtube.com/watch?v=lPG1vLT1iJ0
+                    - heading "Banoffee Pie YouTube Preppy Kitchen 15 Jul 2020" [level=3] [ref=e409]:
+                      - generic [ref=e412]: Banoffee Pie
+                      - generic [ref=e414]:
+                        - generic [ref=e415]:
+                          - text: YouTube
+                          - generic [ref=e416]: · Preppy Kitchen
+                        - generic [ref=e417]: 15 Jul 2020
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: YouTube
+                            - generic: · Preppy Kitchen
+                      - button "About this result" [ref=e418] [cursor=pointer]:
+                        - img [ref=e421]
+                - button "Banoffee Pie by Preppy Kitchen on YouTube. Play on Google. 9:39" [ref=e423] [cursor=pointer]:
+                  - generic [ref=e424]:
+                    - img [ref=e430]
+                    - generic [ref=e433]:
+                      - generic [ref=e434]: 9:39
+                      - img [ref=e437]
+              - 'button "Learn to make a popular UK dessert: banana toffee pie with an easy graham cracker crust, dulce de leche, whipped cream, & chocolate." [ref=e440] [cursor=pointer]':
+                - generic [ref=e444]: "Learn to make a popular UK dessert: banana toffee pie with an easy graham cracker crust, dulce de leche, whipped cream, & chocolate."
+          - link "View all videos" [ref=e447] [cursor=pointer]:
+            - /url: /search?sca_esv=5d2af034129297de&udm=7&q=banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8ccDKAJ6BAgbEAQ
+            - separator [ref=e448]
+            - generic [ref=e449]:
+              - generic [ref=e450]: View all
+              - img [ref=e452]
+        - generic [ref=e456]:
+          - heading "Web results" [level=2] [ref=e457]
+          - generic [ref=e458]:
+            - generic [ref=e461]:
+              - link "Classic Banoffee Pie Recipe Carnation UK https://www.carnation.co.uk › recipes › classic-banoffee..." [ref=e463] [cursor=pointer]:
+                - /url: https://www.carnation.co.uk/recipes/classic-banoffee-pie-recipe
+                - heading "Classic Banoffee Pie Recipe" [level=3] [ref=e464]
+                - generic [ref=e469]:
+                  - generic [ref=e471]: Carnation UK
+                  - generic [ref=e473]: https://www.carnation.co.uk › recipes › classic-banoffee...
+              - button "About this result" [ref=e474] [cursor=pointer]:
+                - img [ref=e477]
+            - generic [ref=e481]:
+              - text: Making this instantly recognisable dessert is easy with Carnation! Get our
+              - emphasis [ref=e482]: Classic Banoffee Pie recipe
+              - text: here and whip up a homemade treat that tastes great.
+            - link "banoffee pie recipe from www.carnation.co.uk" [ref=e485] [cursor=pointer]:
+              - /url: https://www.carnation.co.uk/recipes/classic-banoffee-pie-recipe
+              - img "banoffee pie recipe from www.carnation.co.uk" [ref=e487]
+            - generic [ref=e489]: 20 mins
+        - generic [ref=e495]:
+          - heading "Recipes" [level=3] [ref=e497]
+          - generic [ref=e499]:
+            - generic [ref=e500]:
+              - generic [ref=e504]:
+                - link "Banoffee Pie Sally's Baking Addiction Rated 4.8 out of 5, 38 user reviews 3 hrs 35 mins Dulce de leche, graham cracker crumbs, toffee bits, heavy whipping cream, vanilla extract" [ref=e506] [cursor=pointer]:
+                  - /url: https://sallysbakingaddiction.com/banoffee-pie/
+                  - generic [ref=e512]:
+                    - heading "Banoffee Pie" [level=3] [ref=e513]
+                    - generic [ref=e515]: Sally's Baking Addiction
+                    - img "Rated 4.8 out of 5, 38 user reviews" [ref=e518]:
+                      - text: "4.8"
+                      - img [ref=e519]
+                      - text: (38)
+                    - generic [ref=e522]: 3 hrs 35 mins
+                    - generic [ref=e524]: Dulce de leche, graham cracker crumbs, toffee bits, heavy whipping cream, vanilla extract
+                - button "Add Banoffee Pie to saves list" [ref=e527]:
+                  - img [ref=e531] [cursor=pointer]
+              - generic [ref=e536]:
+                - link "Banoffee Pie Taming Twins Rated 5.0 out of 5, 44 user reviews 1 hr 30 mins Condensed milk, dark brown sugar, dark chocolate, digestive biscuits, double cream" [ref=e538] [cursor=pointer]:
+                  - /url: https://www.tamingtwins.com/banoffee-pie-recipe/
+                  - generic [ref=e544]:
+                    - heading "Banoffee Pie" [level=3] [ref=e545]
+                    - generic [ref=e547]: Taming Twins
+                    - img "Rated 5.0 out of 5, 44 user reviews" [ref=e550]:
+                      - text: "5.0"
+                      - img [ref=e551]
+                      - text: (44)
+                    - generic [ref=e554]: 1 hr 30 mins
+                    - generic [ref=e556]: Condensed milk, dark brown sugar, dark chocolate, digestive biscuits, double cream
+                - button "Add Banoffee Pie to saves list" [ref=e559]:
+                  - img [ref=e563] [cursor=pointer]
+              - generic [ref=e568]:
+                - link "Banoffee Pie Pinch of Yum Rated 4.9 out of 5, 51 user reviews 2 hrs 25 mins Sweetened condensed milk, graham crackers, brown sugar, vanilla bean paste, heavy cream" [ref=e570] [cursor=pointer]:
+                  - /url: https://pinchofyum.com/banoffee-pie
+                  - generic [ref=e576]:
+                    - heading "Banoffee Pie" [level=3] [ref=e577]
+                    - generic [ref=e579]: Pinch of Yum
+                    - img "Rated 4.9 out of 5, 51 user reviews" [ref=e582]:
+                      - text: "4.9"
+                      - img [ref=e583]
+                      - text: (51)
+                    - generic [ref=e586]: 2 hrs 25 mins
+                    - generic [ref=e588]: Sweetened condensed milk, graham crackers, brown sugar, vanilla bean paste, heavy cream
+                - button "Add Banoffee Pie to saves list" [ref=e591]:
+                  - img [ref=e595] [cursor=pointer]
+            - button "More recipes" [ref=e599] [cursor=pointer]:
+              - separator [ref=e600]
+              - generic [ref=e601]:
+                - generic [ref=e604]: More recipes
+                - img [ref=e606]
+        - generic [ref=e610]:
+          - heading "Web results" [level=2] [ref=e611]
+          - generic [ref=e612]:
+            - generic [ref=e615]:
+              - link "Banoffee Pie - Recipes Nestle Professional India https://www.nestleprofessional.in › Recipes" [ref=e617] [cursor=pointer]:
+                - /url: https://www.nestleprofessional.in/recipes/banoffee-pie
+                - heading "Banoffee Pie - Recipes" [level=3] [ref=e618]
+                - generic [ref=e623]:
+                  - generic [ref=e625]: Nestle Professional India
+                  - generic [ref=e627]: https://www.nestleprofessional.in › Recipes
+              - button "About this result" [ref=e628] [cursor=pointer]:
+                - img [ref=e631]
+            - generic [ref=e634]:
+              - text: A decadent layered dessert featuring buttery cookies crumbs, dulce de leches, caramelised bananas, and a generous topping of whipped cream.
+              - link "Read more" [ref=e635] [cursor=pointer]:
+                - /url: https://www.nestleprofessional.in/recipes/banoffee-pie#:~:text=A%20decadent%20layered%20dessert%20featuring,generous%20topping%20of%20whipped%20cream.
+            - link "banoffee pie recipe from www.nestleprofessional.in" [ref=e638] [cursor=pointer]:
+              - /url: https://www.nestleprofessional.in/recipes/banoffee-pie
+              - img "banoffee pie recipe from www.nestleprofessional.in" [ref=e640]
+        - generic [ref=e645]:
+          - heading "People also ask" [level=2] [ref=e647]
+          - generic [ref=e648]:
+            - button "What are the main ingredients of banoffee pie?" [ref=e654] [cursor=pointer]:
+              - generic [ref=e656]: What are the main ingredients of banoffee pie?
+              - img [ref=e659]
+            - button "Which pie is best for diabetics?" [ref=e668] [cursor=pointer]:
+              - generic [ref=e670]: Which pie is best for diabetics?
+              - img [ref=e673]
+            - button "Can I use condensed milk in banoffee?" [ref=e682] [cursor=pointer]:
+              - generic [ref=e684]: Can I use condensed milk in banoffee?
+              - img [ref=e687]
+            - button "What are the two main flavour elements of a banoffee pie?" [ref=e696] [cursor=pointer]:
+              - generic [ref=e698]: What are the two main flavour elements of a banoffee pie?
+              - img [ref=e701]
+        - generic [ref=e706]:
+          - heading "Web results" [level=2] [ref=e707]
+          - generic [ref=e708]:
+            - generic [ref=e711]:
+              - link "BANOFFEE PIE Bake with Shivesh https://bakewithshivesh.com › banoffee-pie-2" [ref=e713] [cursor=pointer]:
+                - /url: https://bakewithshivesh.com/banoffee-pie-2/
+                - heading "BANOFFEE PIE" [level=3] [ref=e714]
+                - generic [ref=e719]:
+                  - generic [ref=e721]: Bake with Shivesh
+                  - generic [ref=e723]: https://bakewithshivesh.com › banoffee-pie-2
+              - button "About this result" [ref=e724] [cursor=pointer]:
+                - img [ref=e727]
+            - generic [ref=e730]:
+              - generic [ref=e731]: 2 Mar 2023 —
+              - generic [ref=e732]:
+                - text: This
+                - emphasis [ref=e733]: no-bake banoffee pie
+                - text: is a delicious dessert that requires no effort. And, contrary to popular belief, it is extremely simple to prepare.
+              - link "Read more" [ref=e734] [cursor=pointer]:
+                - /url: https://bakewithshivesh.com/banoffee-pie-2/#:~:text=This%20no%2Dbake%20banoffee%20pie%20is,proper%20balance%20of%20all%20ingredients!
+            - link "banoffee pie recipe from bakewithshivesh.com" [ref=e737] [cursor=pointer]:
+              - /url: https://bakewithshivesh.com/banoffee-pie-2/
+              - img "banoffee pie recipe from bakewithshivesh.com" [ref=e739]
+        - generic [ref=e743]:
+          - generic [ref=e746]:
+            - link "Easy banoffee pie recipe Good Food https://www.bbcgoodfood.com › Recipes" [ref=e748] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+              - heading "Easy banoffee pie recipe" [level=3] [ref=e749]
+              - generic [ref=e754]:
+                - generic [ref=e756]: Good Food
+                - generic [ref=e758]: https://www.bbcgoodfood.com › Recipes
+            - button "About this result" [ref=e759] [cursor=pointer]:
+              - img [ref=e762]
+          - generic [ref=e765]:
+            - generic [ref=e766]:
+              - text: Treat loved ones to a banoffee pie for dessert featuring a
+              - emphasis [ref=e767]: classic biscuit base, oozy caramel, bananas, cream and chocolate
+              - text: . Who could resist?
+            - link "Read more" [ref=e768] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie#:~:text=Treat%20loved%20ones%20to%20a,and%20chocolate.%20Who%20could%20resist%3F
+          - link "banoffee pie recipe from www.bbcgoodfood.com" [ref=e771] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+            - img "banoffee pie recipe from www.bbcgoodfood.com" [ref=e773]
+          - generic [ref=e775]:
+            - img "Rated 4.0 out of 5, (92) user reviews" [ref=e776]:
+              - text: "4.0"
+              - img [ref=e777]
+              - text: (92)
+            - text: · 25 mins
+        - generic [ref=e783]:
+          - generic [ref=e786]:
+            - link "Banoffee Pie Recipe Natasha's Kitchen https://natashaskitchen.com › Dessert" [ref=e788] [cursor=pointer]:
+              - /url: https://natashaskitchen.com/banoffee-pie-recipe/
+              - heading "Banoffee Pie Recipe" [level=3] [ref=e789]
+              - generic [ref=e794]:
+                - generic [ref=e796]: Natasha's Kitchen
+                - generic [ref=e798]: https://natashaskitchen.com › Dessert
+            - button "About this result" [ref=e799] [cursor=pointer]:
+              - img [ref=e802]
+          - generic [ref=e805]:
+            - generic [ref=e806]: 11 Jan 2025 —
+            - generic [ref=e807]:
+              - text: This Banoffee Pie is a magical tri-layer confection of
+              - emphasis [ref=e808]: bananas, toffee and whipped cream
+              - text: that will send your taste buds into an overdrive.
+            - link "Read more" [ref=e809] [cursor=pointer]:
+              - /url: https://natashaskitchen.com/banoffee-pie-recipe/#:~:text=This%20Banoffee%20Pie%20is%20a,taste%20buds%20into%20an%20overdrive.
+          - link "banoffee pie recipe from natashaskitchen.com" [ref=e812] [cursor=pointer]:
+            - /url: https://natashaskitchen.com/banoffee-pie-recipe/
+            - img "banoffee pie recipe from natashaskitchen.com" [ref=e814]
+          - generic [ref=e816]:
+            - img "Rated 4.9 out of 5, (23) user reviews" [ref=e817]:
+              - text: "4.9"
+              - img [ref=e818]
+              - text: (23)
+            - text: · 5 hrs 50 mins
+      - generic [ref=e822]:
+        - generic [ref=e827]:
+          - heading "People also search for" [level=2] [ref=e829]
+          - generic [ref=e831]:
+            - generic [ref=e832]:
+              - link "Easy banoffee pie recipe" [ref=e836] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Easy+banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAgvEAE
+                - generic [ref=e837]:
+                  - generic [ref=e842]: Easy banoffee pie recipe
+                  - img [ref=e846]
+              - link "Banoffee pie recipe Jamie Oliver" [ref=e851] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Banoffee+pie+recipe+Jamie+Oliver&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAhGEAE
+                - generic [ref=e852]:
+                  - generic [ref=e857]: Banoffee pie recipe Jamie Oliver
+                  - img [ref=e861]
+              - link "Easy banoffee pie recipe Mary Berry" [ref=e866] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Easy+banoffee+pie+recipe+Mary+Berry&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAhAEAE
+                - generic [ref=e867]:
+                  - generic [ref=e872]: Easy banoffee pie recipe Mary Berry
+                  - img [ref=e876]
+              - link "Best banoffee pie recipe" [ref=e881] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Best+banoffee+pie+recipe&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAg7EAE
+                - generic [ref=e882]:
+                  - generic [ref=e887]: Best banoffee pie recipe
+                  - img [ref=e891]
+            - generic [ref=e893]:
+              - link "Banoffee pie recipe Nigella" [ref=e897] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Banoffee+pie+recipe+Nigella&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAg5EAE
+                - generic [ref=e898]:
+                  - generic [ref=e903]: Banoffee pie recipe Nigella
+                  - img [ref=e907]
+              - link "Banoffee pie recipe with condensed milk" [ref=e912] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Banoffee+pie+recipe+with+condensed+milk&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAg2EAE
+                - generic [ref=e913]:
+                  - generic [ref=e918]: Banoffee pie recipe with condensed milk
+                  - img [ref=e922]
+              - link "Easy Banoffee pie recipe no-bake" [ref=e927] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Easy+Banoffee+pie+recipe+no-bake&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAgyEAE
+                - generic [ref=e928]:
+                  - generic [ref=e933]: Easy Banoffee pie recipe no-bake
+                  - img [ref=e937]
+              - link "Banoffee pie ingredients" [ref=e942] [cursor=pointer]:
+                - /url: /search?sca_esv=5d2af034129297de&q=Banoffee+pie+ingredients&sa=X&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q1QJ6BAgwEAE
+                - generic [ref=e943]:
+                  - generic [ref=e948]: Banoffee pie ingredients
+                  - img [ref=e952]
+        - navigation [ref=e954]:
+          - heading "Page navigation" [level=1] [ref=e955]
+          - text: "1"
+          - link "Page 2" [ref=e958] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=10&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAE
+            - text: "2"
+          - link "Page 3" [ref=e960] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=20&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAG
+            - text: "3"
+          - link "Page 4" [ref=e962] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=30&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAI
+            - text: "4"
+          - link "Page 5" [ref=e964] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=40&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAK
+            - text: "5"
+          - link "Page 6" [ref=e966] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=50&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAM
+            - text: "6"
+          - link "Page 7" [ref=e968] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=60&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAO
+            - text: "7"
+          - link "Page 8" [ref=e970] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=70&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAQ
+            - text: "8"
+          - link "Page 9" [ref=e972] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=80&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAS
+            - text: "9"
+          - link "Page 10" [ref=e974] [cursor=pointer]:
+            - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=90&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8tMDegQILBAU
+            - text: "10"
+          - heading "Next" [level=2] [ref=e976]:
+            - link "Next" [ref=e977] [cursor=pointer]:
+              - /url: /search?q=banoffee+pie+recipe&sca_esv=5d2af034129297de&ei=sTUMary6KKqcseMPloem-A4&start=10&sa=N&sstk=AU9db-DZ979nuUPZ8GUIQsI5GHrsK2A-k9blG2jXspYA6vLm8K_iaa72z_EHuyhh78g32PBJijCbEA_e-bUtQqkWO5BKOIvvK6CmJQ&ved=2ahUKEwj81rjyjMWUAxUqTmwGHZaDCe8Q8NMDegQILBAW
+              - generic [ref=e979]: Next
+      - navigation
+    - contentinfo [ref=e980]:
+      - heading "Footer links" [level=1] [ref=e981]
+      - generic [ref=e985]:
+        - generic [ref=e987]:
+          - text: India
+          - generic [ref=e989]:
+            - button "121014, Faridabad, Haryana - From your IP address" [ref=e991] [cursor=pointer]:
+              - generic [ref=e992]: 121014, Faridabad, Haryana
+              - generic [ref=e994]:
+                - text: "-"
+                - generic [ref=e995]: From your IP address
+            - text: "-"
+            - button "Update location" [ref=e997] [cursor=pointer]: Update location
+        - generic [ref=e1000]:
+          - link "Help" [ref=e1001] [cursor=pointer]:
+            - /url: https://support.google.com/websearch/?p=ws_results_help&hl=en-IN&fg=1
+          - link "Send feedback" [ref=e1002] [cursor=pointer]:
+            - /url: "#"
+          - link "Privacy" [ref=e1003] [cursor=pointer]:
+            - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+          - link "Terms" [ref=e1004] [cursor=pointer]:
+            - /url: https://policies.google.com/terms?hl=en-IN&fg=1
